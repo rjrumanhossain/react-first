@@ -1,3 +1,4 @@
+import BlogPage from './components/BlogPage'
 import CarouselHomeBanner from './components/CarouselHomeBanner'
 import HomeCategory from './components/HomeCategory'
 import NetflixSeries, {Header, Footer} from './components/NetflixSeries'
@@ -12,7 +13,7 @@ function App() {
         <Products title="Specials Products" />
         <Products title="Features Products" />
         <Products title="New Products" />
-        <NetflixSeries />
+        <BlogPage />
         <Footer/>
     </>
   )
